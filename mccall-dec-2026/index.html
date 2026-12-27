@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<title>Where to stay in McCall, Dec 27 to 30</title>
+<meta name="description" content="Homes and hotels in McCall, Idaho with room for a family of four, all three nights in one place, with prices and booking links.">
+<meta property="og:title" content="Where to stay in McCall, Dec 27 to 30">
+<meta property="og:description" content="Homes and hotels with room for four, all three nights in one place, with prices and booking links.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3 29 27H3z' fill='%231d5f6f'/%3E%3Cpath d='m16 3 5.4 10-3 2-2.4-2-2.4 2-3-2z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<style>
+:root{
+  --ground:#f1f5f7; --card:#ffffff; --ink:#14262d; --soft:#4c6069; --line:#d3dee2;
+  --lake:#1d5f6f; --lake-ink:#ffffff; --wash:#dfebee; --warn:#8a4b08;
+  --head:"Bricolage Grotesque",ui-sans-serif,system-ui,sans-serif;
+  --body:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --ground:#0f191d; --card:#17252b; --ink:#e8f0f2; --soft:#a5b8bf; --line:#2b3e46;
+  --lake:#7cc3d3; --lake-ink:#0c1a1f; --wash:#1b323a; --warn:#f0b56e;
+}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 17px/1.55 var(--body)}
+.page{max-width:920px;margin:0 auto;padding:32px 20px 64px}
+h1,h2,h3{font-family:var(--head);line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.2rem,8vw,3.5rem);font-weight:700;letter-spacing:-.03em}
+h2{font-size:clamp(1.5rem,5vw,1.9rem);font-weight:700;letter-spacing:-.02em;margin:56px 0 6px}
+h3{font-size:1.25rem;font-weight:600;letter-spacing:-.01em}
+p{margin:0}
+a{color:var(--lake)}
+.dates{font-weight:600;color:var(--lake);margin-bottom:10px}
+.intro{margin-top:16px;max-width:38em}
+.sub{color:var(--soft);max-width:40em}
+img{display:block;width:100%;object-fit:cover;background:var(--wash)}
+.price{font-family:var(--head);font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:-.02em;white-space:nowrap}
+.price small{font:400 .875rem/1.4 var(--body);letter-spacing:0;color:var(--soft);white-space:normal}
+.facts{color:var(--soft)}
+.catch{color:var(--ink)}
+.catch b{color:var(--warn);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border-radius:23px;background:var(--lake);color:var(--lake-ink);font-weight:600;text-decoration:none;border:2px solid var(--lake)}
+.btn.quiet{background:transparent;color:var(--lake)}
+.btn:hover{filter:brightness(1.1)}
+a:focus-visible,.pin:focus-visible{outline:3px solid var(--lake);outline-offset:3px;border-radius:6px}
+.btn:focus-visible{border-radius:23px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.num{display:inline-grid;place-items:center;flex:none;width:26px;height:26px;border-radius:50%;background:var(--lake);color:var(--lake-ink);font:600 .8125rem/1 var(--body)}
+.num.h{border-radius:7px;background:var(--ink);color:var(--ground)}
+.name{display:flex;gap:10px;align-items:flex-start}
+
+.pick{background:var(--card);border-radius:18px;overflow:hidden;margin-top:28px}
+.pick img{height:min(56vw,360px)}
+.pick .in{padding:22px 20px 24px}
+.pick h2{margin:0;font-size:clamp(1.6rem,6vw,2.2rem)}
+.tag{font-weight:600;color:var(--lake);margin-bottom:10px}
+.tag.name{align-items:center}
+a[href^="tel:"]{white-space:nowrap}
+.pick .price{font-size:2.4rem;line-height:1.1;margin:12px 0 14px}
+.pick .price small{display:block;margin-top:4px}
+.pick p+p{margin-top:12px}
+
+.alts{display:grid;gap:30px;margin-top:22px}
+.alt{display:grid;gap:14px}
+.alt img{height:210px;border-radius:14px}
+.alt .price{font-size:1.7rem;margin:6px 0 4px}
+.alt .why{font-weight:600}
+.alt p+p{margin-top:6px}
+
+.rows{list-style:none;margin:18px 0 0;padding:0;border-top:1px solid var(--line)}
+.rows li{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.rows .name a{font-weight:600;padding:2px 0}
+.rows .price{font-size:1.25rem;text-align:right}
+.rows .facts{grid-column:1/-1;font-size:.97rem;padding-left:36px}
+
+#map{height:420px;border-radius:16px;margin-top:18px;background:var(--wash);z-index:0}
+.pin{display:grid!important;place-items:center;width:28px!important;height:28px!important;border-radius:50%;background:#1d5f6f;color:#fff;border:2px solid #fff;font:600 13px/1 var(--body);box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.pin.h{background:#14262d;border-radius:8px}
+.leaflet-popup-content{font:400 15px/1.45 var(--body)}
+.leaflet-container a{color:#1d5f6f}
+
+.notes{margin:16px 0 0;padding-left:1.2em;max-width:42em}
+.notes li+li{margin-top:10px}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--soft);font-size:.94rem;max-width:44em}
+
+@media (min-width:720px){
+  .page{padding:56px 32px 96px}
+  .pick{display:grid;grid-template-columns:1fr 1fr}
+  .pick img{height:100%;min-height:440px}
+  .pick .in{padding:32px 30px}
+  .alt{grid-template-columns:280px 1fr;gap:26px;align-items:start}
+  .alt img{height:220px}
+}
+@media (prefers-reduced-motion:no-preference){.btn{transition:filter .15s}}
+</style>
+</head>
+<body>
+<main class="page">
+<header>
+  <p class="dates">Sunday, December 27 to Wednesday, December 30</p>
+  <h1>Where to stay in McCall</h1>
+  <p class="intro">These homes and hotels were open for all three nights, with room for two adults and two kids in one place. Prices are for the whole stay with tax, checked Saturday evening, December 26. Nothing is booked or held.</p>
+</header>
+
+<article class="pick" data-place data-n="1" data-kind="home" data-lat="44.91849" data-lng="-116.09023" data-total="629.10" id="p1">
+  <img src="https://images.casago.com/unit-images/pal/1013465/698351b9aac9f10012667da8.jpg?w=1200&amp;q=80&amp;auto=format" alt="Aspen Village townhome" referrerpolicy="no-referrer">
+  <div class="in">
+    <p class="tag name"><span class="num">1</span>Best fit for the money</p>
+    <h2 class="nm">Aspen Village townhome</h2>
+    <p class="price">$629.10 <small>all in, booked direct with Casago</small></p>
+    <p>Two queen bedrooms, plus a loft with a twin bed and a sofa for the kids. It has a kitchen, a washer and dryer, 2.5 baths and two parking spaces.</p>
+    <p>The indoor saltwater pool, hot tub, sauna and gym are included. The lake is about a 10-minute walk.</p>
+    <p class="catch"><b>Know first:</b> one past guest said the pool closes at 1 PM on Sundays, and that the Wi-Fi was often down. It's rated 4.4 on Casago from 21 reviews, and 4.7 on Airbnb. The person who books must be 21 or older.</p>
+    <div class="acts">
+      <a class="btn" href="https://casago.com/rentals/1013465/?checkIn=12-27-2026&amp;checkOut=12-30-2026&amp;adults=2&amp;children=2">Book on Casago</a>
+      <a class="btn quiet" href="https://www.airbnb.com/rooms/1629106192155480069?check_in=2026-12-27&amp;check_out=2026-12-30&amp;adults=2&amp;children=2">Airbnb, $662.10</a>
+    </div>
+  </div>
+</article>
+
+<section aria-labelledby="alts">
+  <h2 id="alts">Three other good choices</h2>
+  <p class="sub">Each one beats the townhome on something, and costs more.</p>
+  <div class="alts">
+    <article class="alt" data-place data-n="2" data-kind="home" data-lat="44.9189" data-lng="-116.0913" data-total="665.89" id="p2">
+      <img src="https://gallery.streamlinevrs.com/stl-default-images/2433/home/847228/1780019165_image.jpeg" alt="Aspen 4 Seasons condo" loading="lazy" referrerpolicy="no-referrer">
+      <div>
+        <div class="name"><span class="num">2</span><h3 class="nm">Aspen 4 Seasons condo</h3></div>
+        <p class="price">$665.89</p>
+        <p class="why">A bed for each kid, and three bedrooms</p>
+        <p class="facts">King, queen, and four twins in the loft. Two baths, wood stove, kitchen, laundry. The outdoor pool is summer only, and the indoor pool nearby costs extra.</p>
+        <p class="catch"><b>Know first:</b> the manager's office is closed Sundays, and they need ID and a signed agreement. Call before you pay, to be sure you'll get the door code in time: <a href="tel:+12086340030">(208) 634-0030</a>. The person who books must be 25 or older.</p>
+        <div class="acts"><a class="btn" href="https://donerightmanagement.com/property/aspen-4-seasons/?sd=12%2F27%2F2026&amp;ed=12%2F30%2F2026&amp;oc=4">Book with DoneRight</a><a class="btn quiet" href="https://www.airbnb.com/rooms/1224131653369866090?check_in=2026-12-27&amp;check_out=2026-12-30&amp;adults=2&amp;children=2">Airbnb, $898.67</a></div>
+      </div>
+    </article>
+    <article class="alt" data-place data-n="3" data-kind="home" data-lat="44.91131" data-lng="-116.10492" data-total="929.28" id="p3">
+      <img src="https://a0.muscache.com/im/pictures/miso/Hosting-50697145/original/d3085098-2a90-4d56-b228-f8bce13732cb.jpeg?im_w=720" alt="Lakefront condo on Payette Lake" loading="lazy" referrerpolicy="no-referrer">
+      <div>
+        <div class="name"><span class="num">3</span><h3 class="nm">Crystal Beach lake condo</h3></div>
+        <p class="price">$929.28</p>
+        <p class="why">Right on Payette Lake, and walkable to downtown</p>
+        <p class="facts">Two bedrooms, one with a queen and one with two twins. Two baths, and a patio facing the lake and mountains. Rated 4.87 from 60 reviews.</p>
+        <p class="catch"><b>Know first:</b> the host calls it "a little dated". You get part of your money back if you cancel before check-in.</p>
+        <div class="acts"><a class="btn" href="https://www.airbnb.com/rooms/50697145?check_in=2026-12-27&amp;check_out=2026-12-30&amp;adults=2&amp;children=2">Book on Airbnb</a></div>
+      </div>
+    </article>
+    <article class="alt" data-place data-n="4" data-kind="home" data-lat="44.90343" data-lng="-116.12847" data-total="1027.29" id="p4">
+      <img src="https://a0.muscache.com/im/pictures/5bd9211d-7b07-4a2c-aaa9-1ce45a2fce85.jpg?im_w=720" alt="Mountain Lake Escape townhome living room" loading="lazy" referrerpolicy="no-referrer">
+      <div>
+        <div class="name"><span class="num">4</span><h3 class="nm">Mountain Lake Escape townhome</h3></div>
+        <p class="price">$1,027.29</p>
+        <p class="why">The most space, and very good reviews</p>
+        <p class="facts">Three bedrooms and three baths on three floors: a king and two queens. It has a garage, a fireplace and a grill on the balcony. Rated 4.97 from 110 reviews.</p>
+        <p class="catch"><b>Know first:</b> the lake is about a 20-minute walk, and the booking is non-refundable.</p>
+        <div class="acts"><a class="btn" href="https://www.airbnb.com/rooms/46898467?check_in=2026-12-27&amp;check_out=2026-12-30&amp;adults=2&amp;children=2">Book on Airbnb</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section aria-labelledby="hotels">
+  <h2 id="hotels">Hotels</h2>
+  <p class="sub">One room for four. The Super 8 price is from its own site for a room with two queens. The others are from Google Hotels, so confirm the total and a room that sleeps four when you book.</p>
+  <ul class="rows">
+    <li data-place data-n="A" data-kind="hotel" data-lat="44.904732" data-lng="-116.098264" data-total="317"><div class="name"><span class="num h">A</span><a class="nm" href="https://www.nordicinnmccall.com/rooms">Nordic Inn</a></div><p class="price">$317</p><p class="facts">Rated 4.7. Has rooms with two queens. <a href="tel:+12086347671">(208) 634-7671</a></p></li>
+    <li data-place data-n="B" data-kind="hotel" data-lat="44.895243" data-lng="-116.095221" data-total="369.60"><div class="name"><span class="num h">B</span><a class="nm" href="https://www.wyndhamhotels.com/super-8/mccall-idaho/super-8-mccall/rooms-rates?checkInDate=12/27/2026&amp;checkOutDate=12/30/2026&amp;adults=2&amp;children=2&amp;rooms=1">Super 8 by Wyndham</a></div><p class="price">$369.60</p><p class="facts">Rated 4.3. $351.12 for Wyndham Rewards members, which is free to join. Two queens, hot tub, light breakfast item. Sold as refundable, so check the cancel-by time. <a href="tel:+12086344637">(208) 634-4637</a></p></li>
+    <li data-place data-n="C" data-kind="hotel" data-lat="44.900571" data-lng="-116.098439" data-total="486"><div class="name"><span class="num h">C</span><a class="nm" href="https://www.google.com/travel/search?q=The%20Evergreen%20Hotel%20McCall%20Idaho">The Evergreen Hotel</a></div><p class="price">$486</p><p class="facts">Rated 4.4. Indoor pool and hot tub. Breakfast costs extra, and past guests mention a resort fee.</p></li>
+    <li data-place data-n="D" data-kind="hotel" data-lat="44.905487" data-lng="-116.096825" data-total="514"><div class="name"><span class="num h">D</span><a class="nm" href="https://thirdstreetinn.com/">Third Street Inn</a></div><p class="price">$514</p><p class="facts">Rated 4.2. Large indoor pool and hot tub. Has rooms with two or three queens. No breakfast. <a href="tel:+12086346300">(208) 634-6300</a></p></li>
+    <li data-place data-n="E" data-kind="hotel" data-lat="44.904583" data-lng="-116.097113" data-total="520"><div class="name"><span class="num h">E</span><a class="nm" href="https://thescandiainn.com/rooms">The Scandia Inn</a></div><p class="price">$520</p><p class="facts">Rated 4.7. Hot tub, fire pits and free s'mores. Has rooms with two queens. <a href="tel:+12086347394">(208) 634-7394</a></p></li>
+    <li data-place data-n="F" data-kind="hotel" data-lat="44.895833" data-lng="-116.094718" data-total="744"><div class="name"><span class="num h">F</span><a class="nm" href="https://www.google.com/travel/search?q=Best%20Western%20Plus%20McCall%20Lodge%20%26%20Suites">Best Western Plus McCall Lodge</a></div><p class="price">$744</p><p class="facts">Rated 4.3. Indoor pool, hot tub and free breakfast.</p></li>
+    <li data-place data-n="G" data-kind="hotel" data-lat="44.911015" data-lng="-116.097885" data-total="904"><div class="name"><span class="num h">G</span><a class="nm" href="https://hotelmccall.com/rooms/">Hotel McCall</a></div><p class="price">$904</p><p class="facts">Rated 4.5. Downtown by the lake, with an indoor pool and a restaurant. <a href="tel:+12086348105">(208) 634-8105</a></p></li>
+  </ul>
+</section>
+
+<section aria-labelledby="more">
+  <h2 id="more">More homes</h2>
+  <p class="sub">All on Airbnb. Non-refundable unless it says otherwise.</p>
+  <ul class="rows">
+    <li data-place data-n="5" data-kind="home" data-lat="44.9216" data-lng="-116.0922" data-total="581.04"><div class="name"><span class="num">5</span><a class="nm" href="https://www.airbnb.com/rooms/1811328177652431550?check_in=2026-12-27&amp;check_out=2026-12-30&amp;adults=2&amp;children=2">Beach studio by Davis Beach</a></div><p class="price">$581.04</p><p class="facts">One room for all four: a Murphy bed and a sectional couch. No reviews yet. Partial refund if you cancel before check-in.</p></li>
+    <li data-place data-n="6" data-kind="home" data-lat="44.9084" data-lng="-116.0987" data-total="811.91"><div class="name"><span class="num">6</span><a class="nm" href="https://www.airbnb.com/rooms/1323222289598003142?check_in=2026-12-27&amp;check_out=2026-12-30&amp;adults=2&amp;children=2">Stylish downtown cottage</a></div><p class="price">$811.91</p><p class="facts">One bedroom, two beds. A short walk to shops, food and the lake. Rated 4.9 from 30 reviews.</p></li>
+    <li data-place data-n="7" data-kind="home" data-lat="44.9171" data-lng="-116.0867" data-total="1063.59"><div class="name"><span class="num">7</span><a class="nm" href="https://www.airbnb.com/rooms/46191244?check_in=2026-12-27&amp;check_out=2026-12-30&amp;adults=2&amp;children=2">Cozy condo with pool and gym</a></div><p class="price">$1,063.59</p><p class="facts">Also in Aspen Village, with the same indoor pool as the first pick. Two bedrooms, three beds, garage, free firewood. Rated 4.95 from 279 reviews.</p></li>
+    <li data-place data-n="8" data-kind="home" data-lat="44.90996" data-lng="-116.1049" data-total="1270.50"><div class="name"><span class="num">8</span><a class="nm" href="https://www.airbnb.com/rooms/48606979?check_in=2026-12-27&amp;check_out=2026-12-30&amp;adults=2&amp;children=2">Remodeled lake condo</a></div><p class="price">$1,270.50</p><p class="facts">A king room and a kids' room with two sets of bunk beds. Rated 4.8 from 15 reviews. Partial refund if you cancel before check-in.</p></li>
+    <li data-place data-n="9" data-kind="home" data-lat="44.91481" data-lng="-116.12139" data-total="1391.50"><div class="name"><span class="num">9</span><a class="nm" href="https://www.airbnb.com/rooms/1135595655404023022?check_in=2026-12-27&amp;check_out=2026-12-30&amp;adults=2&amp;children=2">Lake view apartment near Shore Lodge</a></div><p class="price">$1,391.50</p><p class="facts">Two bedrooms, four beds, one bath. Lake view, but no lake access. Rated 5.0 from 9 reviews.</p></li>
+    <li data-place data-n="10" data-kind="home" data-lat="44.91986" data-lng="-116.06805" data-total="1542.75"><div class="name"><span class="num">10</span><a class="nm" href="https://www.airbnb.com/rooms/1529704719252393326?check_in=2026-12-27&amp;check_out=2026-12-30&amp;adults=2&amp;children=2">McCall Mountain townhome</a></div><p class="price">$1,542.75</p><p class="facts">Three bedrooms, one with a bunk bed. A short drive to downtown. Rated 5.0 from 5 reviews.</p></li>
+    <li data-place data-n="11" data-kind="home" data-lat="44.90622" data-lng="-116.09247" data-total="1602.04"><div class="name"><span class="num">11</span><a class="nm" href="https://www.airbnb.com/rooms/54097612?check_in=2026-12-27&amp;check_out=2026-12-30&amp;adults=2&amp;children=2">Blackbear Lodge</a></div><p class="price">$1,602.04</p><p class="facts">Three bedrooms. The kids' room has a bunk bed, toys and books, and there's a game room and a fire pit. Rated 5.0 from 66 reviews.</p></li>
+  </ul>
+</section>
+
+<section aria-labelledby="where">
+  <h2 id="where">Where they are</h2>
+  <p class="sub">Round pins are homes and square pins are hotels. Airbnb pins are approximate. Tap a pin for the price.</p>
+  <div id="map" role="region" aria-label="Map of the homes and hotels"></div>
+</section>
+
+<section aria-labelledby="notes">
+  <h2 id="notes">Before you book</h2>
+  <ul class="notes">
+    <li>Book Saturday night if you can. Check-in is Sunday at about 4 PM, and most of these homes are non-refundable at this point.</li>
+    <li>Casago doesn't show its cancellation terms until later in checkout, so read them there.</li>
+    <li>Vacasa has about 72 homes in McCall, and its site and Vrbo's couldn't be searched. If nothing here fits, look at <a href="https://www.vacasa.com/usa/Idaho/McCall/">Vacasa</a> and <a href="https://www.vrbo.com/search?destination=McCall%2C%20Idaho&amp;startDate=2026-12-27&amp;endDate=2026-12-30&amp;adults=2">Vrbo</a>.</li>
+    <li>Shore Lodge had no room for these dates.</li>
+  </ul>
+</section>
+
+<footer>Prices for the homes come from each site's checkout page on December 26, about 8 PM Mountain. Hotel prices are from about 6:30 PM. They can change or sell out. Photos load from the listings.</footer>
+</main>
+<script src="vendor/leaflet.js"></script>
+<script>
+(() => {
+  const el = document.getElementById('map');
+  if (!window.L) { el.outerHTML = '<p class="sub">The map could not load.</p>'; return; }
+  const touch = matchMedia('(pointer:coarse)').matches;
+  const map = L.map(el, {scrollWheelZoom:false, dragging:!touch, zoomSnap:.25});
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom:19, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+  // Neighbours that would sit on top of each other are fanned out by a few pixels.
+  const nudge = {1:[14,10], 2:[-14,-2], 7:[16,14], 5:[0,-10], 3:[-12,-8], 8:[-8,14], A:[-18,-4], D:[4,-14], E:[14,14], 11:[20,2], G:[4,-8], B:[-14,6], F:[14,6], 6:[-14,-6]};
+  const all = [];
+  document.querySelectorAll('[data-place]').forEach(p => {
+    const d = p.dataset, at = [+d.lat, +d.lng], [dx,dy] = nudge[d.n] || [0,0];
+    const name = p.querySelector('.nm').textContent, price = p.querySelector('.price').firstChild.textContent.trim();
+    const link = (p.querySelector('.btn') || p.querySelector('a.nm')).href;
+    const icon = L.divIcon({className:'pin' + (d.kind === 'hotel' ? ' h' : ''), html:d.n, iconSize:[28,28], iconAnchor:[14-dx,14-dy], popupAnchor:[dx,dy-14]});
+    const box = document.createElement('div'), a = document.createElement('a');
+    a.href = link; a.textContent = name; box.append(a, document.createElement('br'), price + ' for three nights');
+    L.marker(at, {icon, title:name + ', ' + price, alt:name, keyboard:true}).bindPopup(box).addTo(map);
+    all.push(at);
+  });
+  map.fitBounds(all, {padding:[34,34]});
+})();
+</script>
+</body>
+</html>
